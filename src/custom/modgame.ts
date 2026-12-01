@@ -59,9 +59,6 @@ export function show_commentary_hook(topic: string, engine: GnustoEngine): strin
     return null;
 }
 
-const escape_pod_shift = { x:127, y:179.9 };
-const escape_pod_half_shift = { x:46, y:90 };
-
 function offset_for_room(zstate: ZStatePlus, locname: string): OptPosition
 {
     switch (locname) {
@@ -144,8 +141,6 @@ function transform_for(zstate: ZStatePlus, locname: string): string
 
 export function map_adjustments(zstate: ZStatePlus): ExtraToggle[]
 {
-    let pod_moved = (zstate.globals[212] >= 5); // BLOWUP-COUNTER
-
     let ls = [];
 
     if (true) {
