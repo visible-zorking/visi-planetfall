@@ -192,7 +192,7 @@ src:VERBS-1894: A number of handy cheat codes, now commented out. The commands w
 
 src:VERBS-1918: This is a quote from _Alice’s Restaurant_, not a harsh indictment of the cheater. Or, well, both, I suppose.
 
-rtn:PRINT-OUT-F: The `FIXED-FONT` declarations be wrapped only around the tabular status report, not this entire message.
+rtn:PRINT-OUT-F: The `FIXED-FONT` declarations should be wrapped only around the tabular status report, not this entire message.
 
 src:COMPTWO-1530: I wonder what this was attached to? Note that the message is a whimsical mashup of the endings of *Zork 1*, *Zork 3*, *Deadline*, and *Starcross*.
 
